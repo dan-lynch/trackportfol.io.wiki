@@ -7,7 +7,7 @@
 * Stop Apache from running on startup `sudo systemctl disable apache2 && sudo systemctl stop apache2`
 
 * Setup reverse proxy
-> 1. Copy /server/reverseproxy/nginx.conf to /etc/nginx/sites-available/trackportfol.io
+> 1. Copy /.nginx/reverseproxy_nginx.conf to /etc/nginx/sites-available/trackportfol.io
 > 2. Run certbot --nginx
 > 3. Start nginx systemctl enable nginx
 
@@ -15,11 +15,9 @@
 
 * Lock down docker containers with: `iptables -I DOCKER-USER -i eth0 ! -s 172.20.0.1 -j DROP`
 
-* Decrypt schema files
+* Decrypt protected files
 
-* Populate .env file
-
-* Run maunal_deploy.sh script
+* Run manual_deploy.sh script (or trigger deployment using Github Actions)
 
 * Start reverse proxy `systemctl enable nginx and systemctl start nginx`
 
