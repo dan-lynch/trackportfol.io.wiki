@@ -16,7 +16,11 @@
 
 * (Optional - for strict SSL) Run certbot `sudo certbot --nginx`
 
-* Install **python3**, **pip**, **nodejs**, **forever**, **sendgrid**, **yfinance**, **lxml**
+* Install **python3**, **pip**, **nodejs**
+
+* Install forever `sudo npm install forever -g`
+
+* Install python modules **sendgrid**, **yfinance**, **lxml** (with sudo python3 -m pip install <module>)
 
 * Clone python project repo `git clone https://github.com/dan-lynch/trackportfolio-py.git`
 
