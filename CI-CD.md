@@ -8,4 +8,4 @@
 ### Continuous deployment
 * Every change that passes code review and automated testing is automatically deployed (PR merged into master triggers build and deployment)
 
-![Flow](https://i.imgur.com/SdOO9js.png)
+![Flow](https://imgur.com/9kdDuGC)
