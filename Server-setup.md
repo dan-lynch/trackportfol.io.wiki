@@ -13,3 +13,5 @@
 > 2. Run `certbot --nginx`
 > 3. Start nginx `systemctl enable nginx`
 > 4. Start nginx `systemctl enable nginx and systemctl start nginx`
+
+* Run certbot `sudo certbot --nginx`
