@@ -9,8 +9,7 @@
 * Run manual_deploy.sh script (or trigger deployment using Github Actions)
 
 * Setup nginx
-> 1. Copy /.nginx/trackportfol.io to /etc/nginx/conf.d/trackportfol.io
-> 2. Run certbot --nginx
-> 3. Start nginx systemctl enable nginx
-
-* Start nginx `systemctl enable nginx and systemctl start nginx`
+> 1. Copy `/.nginx/trackportfol.io` to `/etc/nginx/conf.d/trackportfol.io`
+> 2. Run `certbot --nginx`
+> 3. Start nginx `systemctl enable nginx`
+> 4. Start nginx `systemctl enable nginx and systemctl start nginx`
