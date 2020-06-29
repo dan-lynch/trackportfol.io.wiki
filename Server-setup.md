@@ -20,7 +20,7 @@
 
 * Install forever `sudo npm install forever -g`
 
-* Install python modules **sendgrid**, **yfinance**, **lxml** (with sudo python3 -m pip install <module>)
+* Install python modules **sendgrid**, **yfinance**, **lxml** (with sudo python3 -m pip install [MODULE])
 
 * Clone python project repo `git clone https://github.com/dan-lynch/trackportfolio-py.git`
 
