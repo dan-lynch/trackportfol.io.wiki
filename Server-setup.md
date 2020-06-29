@@ -15,3 +15,9 @@
 > 4. Start nginx `systemctl enable nginx and systemctl start nginx`
 
 * Run certbot `sudo certbot --nginx`
+
+* Install **python3**, **pip**, **nodejs**, **forever**, **sendgrid**, **yfinance**, **lxml**
+
+* Clone python project repo `git clone https://github.com/dan-lynch/trackportfolio-py.git`
+
+* Run `forever start -c python3 emailService.py` and `forever start -c python3 pricingService.py`
