@@ -21,6 +21,8 @@ We should look to more clearly defined the separation between what is open sourc
 
 I propose we move the GraphQL and DB files out of out main repo, and have one open source repo (Next.js client) that is clearly defined with no encrypted files.
 
+Note: Can still trigger an API deployment using GitHub actions from main public repo - just need to create a deployDB.txt file with a version, and whenever we want to trigger a deployment - just update file (could be a version #?)
+
 Then we either:
 - have one repo for everything else (monorepo-style)
 - continue having seperate repos for each service (graphql, db, python, app)
